@@ -15,7 +15,6 @@ It supports both command-line and interactive execution modes.
 - Encrypt and decrypt text using DES or Triple DES (3DES)
 - Command-line argument support for automation
 - Interactive menu for manual operation
-- Padding options: **PKCS5** (default), zero, or none
 - Modular Python implementation for easy integration
 
 ## Requirements
