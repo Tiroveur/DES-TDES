@@ -1,5 +1,10 @@
 # DES-TDES
 
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Tiroveur/DES-TDES.svg)](https://github.com/Tiroveur/DES-TDES/stargazers)
+
 Implementation of the **DES** and **Triple DES (3DES)** encryption algorithms in Python.
 
 This project provides a simple and modular approach to encryption and decryption using the Data Encryption Standard and its extended variant.  
@@ -15,7 +20,9 @@ It supports both command-line and interactive execution modes.
 
 ## Requirements
 
-- Python 3.8 or higher
+- Python 3.12.3 or higher
+- pip    24.0   or higher
+
 - Dependencies listed in `requirements.txt`
 
 ## Installation
